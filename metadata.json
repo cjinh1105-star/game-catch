@@ -1,0 +1,6 @@
+{
+  "name": "모던 미니멀 두더지 잡기",
+  "description": "닉네임으로 즐기는 30초 두더지 잡기 게임. 0.8초마다 등장하는 두더지를 잡고 최고점수와 Top 3 랭킹을 브라우저에 저장하세요.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
